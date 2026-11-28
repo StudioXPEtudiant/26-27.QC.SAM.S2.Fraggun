@@ -47,6 +47,27 @@
 				}
 			],
 			"sid": 409655889060176
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "Sprite2",
+					"sid": 809115631689519,
+					"parameters": {
+						"object": "Sprite"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "destroy",
+					"objectClass": "Sprite",
+					"sid": 755116461912667
+				}
+			],
+			"sid": 519649597800344
 		}
 	],
 	"sid": 158978062732220
