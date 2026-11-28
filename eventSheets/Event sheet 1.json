@@ -56,18 +56,62 @@
 					"objectClass": "Sprite2",
 					"sid": 809115631689519,
 					"parameters": {
-						"object": "Sprite"
+						"object": "Enemy1"
 					}
 				}
 			],
 			"actions": [
 				{
 					"id": "destroy",
-					"objectClass": "Sprite",
+					"objectClass": "Enemy1",
 					"sid": 755116461912667
 				}
 			],
 			"sid": 519649597800344
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-tick",
+					"objectClass": "System",
+					"sid": 572609281125815
+				}
+			],
+			"actions": [
+				{
+					"type": "script",
+					"language": "javascript",
+					"script": [
+						"",
+						"const player = runtime.objects.Player.getFirstInstance();",
+						"",
+						"",
+						"const speed = 10;",
+						"",
+						"",
+						"if (player) {",
+						"",
+						"",
+						"    const monsters = runtime.objects.Enemy1.getAllInstances();",
+						"",
+						"    monsters.forEach(monster => {",
+						"",
+						"        const angle = Math.atan2(player.y - monster.y, player.x - monster.x);",
+						"",
+						"        const distanceX = Math.cos(angle) * speed * runtime.dt;",
+						"        const distanceY = Math.sin(angle) * speed * runtime.dt;",
+						"",
+						"",
+						"        monsters.x += distanceX;",
+						"",
+						"        monsters.y += distanceY;",
+						"    });",
+						"}"
+					]
+				}
+			],
+			"sid": 410241820325696
 		}
 	],
 	"sid": 158978062732220

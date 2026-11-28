@@ -9,14 +9,14 @@
 		{
 			"type": "plugin",
 			"id": "Keyboard",
-			"name": "Clavier",
+			"name": "Keyboard",
 			"author": "Scirra",
 			"bundled": false
 		},
 		{
 			"type": "plugin",
 			"id": "Mouse",
-			"name": "Souris",
+			"name": "Mouse",
 			"author": "Scirra",
 			"bundled": false
 		},
@@ -30,28 +30,21 @@
 		{
 			"type": "behavior",
 			"id": "Bullet",
-			"name": "Projectile",
+			"name": "Bullet",
 			"author": "Scirra",
 			"bundled": false
 		},
 		{
 			"type": "behavior",
 			"id": "EightDir",
-			"name": "8 Directions",
+			"name": "8 Direction",
 			"author": "Scirra",
 			"bundled": false
 		},
 		{
 			"type": "behavior",
 			"id": "scrollto",
-			"name": "Défiler vers",
-			"author": "Scirra",
-			"bundled": false
-		},
-		{
-			"type": "behavior",
-			"id": "wrap",
-			"name": "Enrouler",
+			"name": "Scroll To",
 			"author": "Scirra",
 			"bundled": false
 		}
@@ -65,7 +58,7 @@
 			"Sprite2",
 			"Background",
 			"Sprite4",
-			"Sprite"
+			"Enemy1"
 		],
 		"subfolders": []
 	},
@@ -73,7 +66,9 @@
 	"autosaveData": null,
 	"containers": [],
 	"families": {
-		"items": [],
+		"items": [
+			"Monsters"
+		],
 		"subfolders": []
 	},
 	"layouts": {
