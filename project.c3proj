@@ -50,6 +50,13 @@
 		},
 		{
 			"type": "behavior",
+			"id": "solid",
+			"name": "Solide",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
 			"id": "wrap",
 			"name": "Enrouler",
 			"author": "Scirra",
@@ -65,7 +72,11 @@
 			"Sprite2",
 			"Background",
 			"Sprite4",
-			"Sprite"
+			"Sprite",
+			"Sprite3",
+			"Sprite5",
+			"Sprite6",
+			"Sprite7"
 		],
 		"subfolders": []
 	},

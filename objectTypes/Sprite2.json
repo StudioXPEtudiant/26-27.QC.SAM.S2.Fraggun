@@ -8,8 +8,8 @@
 	"behaviorTypes": [
 		{
 			"behaviorId": "Bullet",
-			"name": "Bullet",
-			"sid": 565034816484032
+			"name": "Projectile",
+			"sid": 151094273718006
 		}
 	],
 	"effectTypes": [],
