@@ -24,8 +24,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 646,
-						"y": 477,
+						"x": 649,
+						"y": 466,
 						"width": 1309,
 						"height": 1010.9999999999999,
 						"originX": 0.5,
@@ -64,11 +64,6 @@
 								"allow-sliding": false,
 								"default-controls": true,
 								"enabled": true
-							}
-						},
-						"Wrap": {
-							"properties": {
-								"wrap-to": "layout"
 							}
 						},
 						"ScrollTo": {
@@ -178,7 +173,7 @@
 					}
 				},
 				{
-					"type": "Sprite",
+					"type": "Enemy1",
 					"properties": {
 						"initially-visible": true,
 						"initial-animation": "Animation 1",

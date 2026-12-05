@@ -12,11 +12,6 @@
 			"sid": 903633692035655
 		},
 		{
-			"behaviorId": "wrap",
-			"name": "Wrap",
-			"sid": 368520322563567
-		},
-		{
 			"behaviorId": "scrollto",
 			"name": "ScrollTo",
 			"sid": 230628546825803

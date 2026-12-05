@@ -1,0 +1,11 @@
+{
+	"name": "Monsters",
+	"plugin-id": "Sprite",
+	"sid": 556512007228499,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"members": [
+		"Enemy1"
+	]
+}

@@ -56,14 +56,12 @@
 					"objectClass": "Sprite2",
 					"sid": 809115631689519,
 					"parameters": {
-						"object": "Sprite"
 					}
 				}
 			],
 			"actions": [
 				{
 					"id": "destroy",
-					"objectClass": "Sprite",
 					"sid": 755116461912667
 				}
 			],
@@ -73,16 +71,20 @@
 			"eventType": "block",
 			"conditions": [
 				{
+<<<<<<< HEAD
 					"id": "on-collision-with-another-object",
 					"objectClass": "Player",
 					"sid": 300931707227820,
 					"parameters": {
 						"object": "Sprite"
 					}
+=======
+>>>>>>> 035ff0f0147a1dcf201c360dfd67e74f7dbb3a92
 				}
 			],
 			"actions": [
 				{
+<<<<<<< HEAD
 					"id": "destroy",
 					"objectClass": "Player",
 					"sid": 554445860106599
@@ -264,6 +266,8 @@
 				}
 			],
 			"sid": 474726749383929
+=======
+>>>>>>> 035ff0f0147a1dcf201c360dfd67e74f7dbb3a92
 		}
 	],
 	"sid": 158978062732220
