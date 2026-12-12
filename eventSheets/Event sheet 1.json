@@ -308,6 +308,29 @@
 				}
 			],
 			"sid": 410241820325696
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-tick",
+					"objectClass": "System",
+					"sid": 117165982917694
+				}
+			],
+			"actions": [
+				{
+					"id": "follow-object",
+					"objectClass": "Sprite3",
+					"sid": 455959722199228,
+					"behaviorType": "Follow",
+					"parameters": {
+						"object": "Player",
+						"from-current-position": false
+					}
+				}
+			],
+			"sid": 343331265972842
 		}
 	],
 	"sid": 158978062732220

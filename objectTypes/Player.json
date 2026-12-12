@@ -25,8 +25,8 @@
 					{
 						"width": 16,
 						"height": 16,
-						"originX": 0.5,
-						"originY": 0.5,
+						"originX": 0.75,
+						"originY": 0.53125,
 						"originalSource": "",
 						"exportFormat": "lossless",
 						"exportQuality": 0.8,

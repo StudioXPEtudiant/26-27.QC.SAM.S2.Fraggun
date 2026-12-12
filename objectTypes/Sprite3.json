@@ -7,9 +7,14 @@
 	"instanceVariables": [],
 	"behaviorTypes": [
 		{
+			"behaviorId": "Follow",
+			"name": "Follow",
+			"sid": 644676112287978
+		},
+		{
 			"behaviorId": "EightDir",
-			"name": "8Directions",
-			"sid": 818083516595627
+			"name": "8Direction",
+			"sid": 912961685389422
 		}
 	],
 	"effectTypes": [],

@@ -80,8 +80,8 @@
 						"y": 226,
 						"width": 50,
 						"height": 50,
-						"originX": 0.5,
-						"originY": 0.5,
+						"originX": 0.75,
+						"originY": 0.53125,
 						"color": [
 							1,
 							1,
@@ -220,7 +220,25 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {
-						"8Directions": {
+						"Follow": {
+							"properties": {
+								"mode": "time",
+								"delay": 0,
+								"max-delay": 0,
+								"history-rate": 30,
+								"follow-x": true,
+								"follow-y": true,
+								"follow-z-elevation": true,
+								"follow-width": false,
+								"follow-height": false,
+								"follow-angle": false,
+								"follow-opacity": false,
+								"follow-visibility": false,
+								"follow-destroyed": true,
+								"enabled": true
+							}
+						},
+						"8Direction": {
 							"properties": {
 								"max-speed": 200,
 								"acceleration": 600,
