@@ -44,7 +44,6 @@
 		{
 			"type": "behavior",
 			"id": "scrollto",
-<<<<<<< HEAD
 			"name": "Défiler vers",
 			"author": "Scirra",
 			"bundled": false
@@ -60,9 +59,6 @@
 			"type": "behavior",
 			"id": "wrap",
 			"name": "Enrouler",
-=======
-			"name": "Scroll To",
->>>>>>> 035ff0f0147a1dcf201c360dfd67e74f7dbb3a92
 			"author": "Scirra",
 			"bundled": false
 		}
@@ -76,15 +72,11 @@
 			"Sprite2",
 			"Background",
 			"Sprite4",
-<<<<<<< HEAD
-			"Sprite",
+			"Enemy1",
 			"Sprite3",
 			"Sprite5",
 			"Sprite6",
 			"Sprite7"
-=======
-			"Enemy1"
->>>>>>> 035ff0f0147a1dcf201c360dfd67e74f7dbb3a92
 		],
 		"subfolders": []
 	},

@@ -73,23 +73,16 @@
 			"eventType": "block",
 			"conditions": [
 				{
-<<<<<<< HEAD
 					"id": "on-collision-with-another-object",
 					"objectClass": "Player",
 					"sid": 300931707227820,
 					"parameters": {
-						"object": "Sprite"
+						"object": "Enemy1"
 					}
-=======
-					"id": "every-tick",
-					"objectClass": "System",
-					"sid": 572609281125815
->>>>>>> 035ff0f0147a1dcf201c360dfd67e74f7dbb3a92
 				}
 			],
 			"actions": [
 				{
-<<<<<<< HEAD
 					"id": "destroy",
 					"objectClass": "Player",
 					"sid": 554445860106599
@@ -105,7 +98,7 @@
 					"objectClass": "Sprite3",
 					"sid": 148243095886504,
 					"parameters": {
-						"object": "Sprite"
+						"object": "Enemy1"
 					}
 				}
 			],
@@ -175,14 +168,14 @@
 					"objectClass": "Sprite6",
 					"sid": 331580927610817,
 					"parameters": {
-						"object": "Sprite"
+						"object": "Enemy1"
 					}
 				}
 			],
 			"actions": [
 				{
 					"id": "destroy",
-					"objectClass": "Sprite",
+					"objectClass": "Enemy1",
 					"sid": 939638750335234
 				}
 			],
@@ -271,7 +264,18 @@
 				}
 			],
 			"sid": 474726749383929
-=======
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-tick",
+					"objectClass": "System",
+					"sid": 572609281125815
+				}
+			],
+			"actions": [
+				{
 					"type": "script",
 					"language": "javascript",
 					"script": [
@@ -304,7 +308,6 @@
 				}
 			],
 			"sid": 410241820325696
->>>>>>> 035ff0f0147a1dcf201c360dfd67e74f7dbb3a92
 		}
 	],
 	"sid": 158978062732220
