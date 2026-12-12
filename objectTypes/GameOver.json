@@ -1,0 +1,16 @@
+{
+	"name": "GameOver",
+	"plugin-id": "Text",
+	"sid": 598196648602599,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "scrollto",
+			"name": "ScrollTo",
+			"sid": 766851666691823
+		}
+	],
+	"effectTypes": []
+}

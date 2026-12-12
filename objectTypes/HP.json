@@ -1,0 +1,10 @@
+{
+	"name": "HP",
+	"plugin-id": "Text",
+	"sid": 169109575004560,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": []
+}

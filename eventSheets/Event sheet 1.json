@@ -2,6 +2,16 @@
 	"name": "Event sheet 1",
 	"events": [
 		{
+			"eventType": "variable",
+			"name": "PlayerHP",
+			"type": "number",
+			"initialValue": "100",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 132015203398686
+		},
+		{
 			"eventType": "block",
 			"conditions": [
 				{
@@ -15,6 +25,11 @@
 					"id": "destroy",
 					"objectClass": "Sprite2",
 					"sid": 328133125987657
+				},
+				{
+					"id": "destroy",
+					"objectClass": "GameOver",
+					"sid": 323052940461456
 				}
 			],
 			"sid": 145512332506345
@@ -88,33 +103,16 @@
 			],
 			"actions": [
 				{
-					"id": "destroy",
-					"objectClass": "Player",
-					"sid": 554445860106599
-				}
-			],
-			"sid": 169479939417737
-		},
-		{
-			"eventType": "block",
-			"conditions": [
-				{
-					"id": "on-collision-with-another-object",
-					"objectClass": "Sprite3",
-					"sid": 148243095886504,
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 316269439681977,
 					"parameters": {
-						"object": "Enemy1"
+						"variable": "PlayerHP",
+						"value": "PlayerHP -10"
 					}
 				}
 			],
-			"actions": [
-				{
-					"id": "destroy",
-					"objectClass": "Sprite3",
-					"sid": 427003998654967
-				}
-			],
-			"sid": 995511873080401
+			"sid": 169479939417737
 		},
 		{
 			"eventType": "block",
@@ -200,33 +198,16 @@
 			],
 			"actions": [
 				{
-					"id": "destroy",
-					"objectClass": "Player",
-					"sid": 844639165316675
-				}
-			],
-			"sid": 214790582797754
-		},
-		{
-			"eventType": "block",
-			"conditions": [
-				{
-					"id": "on-collision-with-another-object",
-					"objectClass": "Sprite3",
-					"sid": 376340316161182,
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 198684566407738,
 					"parameters": {
-						"object": "Sprite7"
+						"variable": "PlayerHP",
+						"value": "PlayerHP -10"
 					}
 				}
 			],
-			"actions": [
-				{
-					"id": "destroy",
-					"objectClass": "Sprite3",
-					"sid": 500341144277946
-				}
-			],
-			"sid": 271531276508925
+			"sid": 214790582797754
 		},
 		{
 			"eventType": "block",
@@ -443,6 +424,62 @@
 				}
 			],
 			"sid": 537357345520674
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-destroyed",
+					"objectClass": "Player",
+					"sid": 163420521191777
+				}
+			],
+			"actions": [
+				{
+					"id": "set-enabled",
+					"objectClass": "Player",
+					"sid": 349211104876109,
+					"behaviorType": "ScrollTo",
+					"parameters": {
+						"state": "disabled"
+					}
+				},
+				{
+					"id": "create-object",
+					"objectClass": "System",
+					"sid": 726072532824762,
+					"parameters": {
+						"object-to-create": "GameOver",
+						"layer": "0",
+						"x": "Player.X",
+						"y": "Player.Y",
+						"create-hierarchy": false,
+						"template-name": "\"\""
+					}
+				}
+			],
+			"sid": 749529729947205
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-tick",
+					"objectClass": "System",
+					"sid": 884353821451143
+				}
+			],
+			"actions": [
+				{
+					"id": "set-text",
+					"objectClass": "HPcounter",
+					"sid": 830399581178386,
+					"parameters": {
+						"text": "PlayerHP"
+					}
+				}
+			],
+			"sid": 746208927058763
 		}
 	],
 	"sid": 158978062732220
