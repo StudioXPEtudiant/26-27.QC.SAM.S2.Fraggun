@@ -65,6 +65,11 @@
 					"id": "destroy",
 					"objectClass": "Enemy1",
 					"sid": 755116461912667
+				},
+				{
+					"id": "destroy",
+					"objectClass": "Sprite2",
+					"sid": 820197916099237
 				}
 			],
 			"sid": 519649597800344
@@ -240,6 +245,11 @@
 					"id": "destroy",
 					"objectClass": "Sprite7",
 					"sid": 528741487204477
+				},
+				{
+					"id": "destroy",
+					"objectClass": "Sprite2",
+					"sid": 446488615878671
 				}
 			],
 			"sid": 836384892918737
@@ -289,19 +299,19 @@
 						"if (player) {",
 						"",
 						"",
-						"    const monsters = runtime.objects.Enemy1.getAllInstances();",
+						"    const Enemy1 = runtime.objects.Enemy1.getAllInstances();",
 						"",
-						"    monsters.forEach(monster => {",
+						"    Enemy1.forEach(Enemy1 => {",
 						"",
-						"        const angle = Math.atan2(player.y - monster.y, player.x - monster.x);",
+						"        const angle = Math.atan2(player.y - Enemy1.y, player.x - Enemy1.x);",
 						"",
 						"        const distanceX = Math.cos(angle) * speed * runtime.dt;",
 						"        const distanceY = Math.sin(angle) * speed * runtime.dt;",
 						"",
 						"",
-						"        monsters.x += distanceX;",
+						"        Enemy1.x += distanceX;",
 						"",
-						"        monsters.y += distanceY;",
+						"        Enemy1.y += distanceY;",
 						"    });",
 						"}"
 					]
@@ -331,6 +341,108 @@
 				}
 			],
 			"sid": 343331265972842
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-tick",
+					"objectClass": "System",
+					"sid": 613329718804665
+				}
+			],
+			"actions": [
+				{
+					"type": "script",
+					"language": "javascript",
+					"script": [
+						"",
+						"const player = runtime.objects.Player.getFirstInstance();",
+						"",
+						"",
+						"const speed = 10;",
+						"",
+						"",
+						"if (player) {",
+						"",
+						"",
+						"    const Sprite7 = runtime.objects.Sprite7.getAllInstances();",
+						"",
+						"    Sprite7.forEach(Sprite7 => {",
+						"",
+						"        const angle = Math.atan2(player.y - Sprite7.y, player.x - Sprite7.x);",
+						"",
+						"        const distanceX = Math.cos(angle) * speed * runtime.dt;",
+						"        const distanceY = Math.sin(angle) * speed * runtime.dt;",
+						"",
+						"",
+						"        Sprite7.x += distanceX;",
+						"",
+						"        Sprite7.y += distanceY;",
+						"    });",
+						"}"
+					]
+				}
+			],
+			"sid": 420613597381127
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-x-seconds",
+					"objectClass": "System",
+					"sid": 904153331765659,
+					"parameters": {
+						"interval-seconds": "3"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "create-object",
+					"objectClass": "System",
+					"sid": 316076219647639,
+					"parameters": {
+						"object-to-create": "Enemy1",
+						"layer": "0",
+						"x": "random(Player.X + ViewportWidth(0))",
+						"y": "random(Player.Y + random(-ViewportHeight(0) / 2, ViewportHeight(0) / 2))",
+						"create-hierarchy": false,
+						"template-name": "\"\""
+					}
+				}
+			],
+			"sid": 235403124178385
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-x-seconds",
+					"objectClass": "System",
+					"sid": 954540345793963,
+					"parameters": {
+						"interval-seconds": "5"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "create-object",
+					"objectClass": "System",
+					"sid": 214600180063377,
+					"parameters": {
+						"object-to-create": "Sprite7",
+						"layer": "0",
+						"x": "random(Player.X + ViewportWidth(0))",
+						"y": "random(Player.Y + random(-ViewportHeight(0) / 2, ViewportHeight(0) / 2))",
+						"create-hierarchy": false,
+						"template-name": "\"\""
+					}
+				}
+			],
+			"sid": 537357345520674
 		}
 	],
 	"sid": 158978062732220
